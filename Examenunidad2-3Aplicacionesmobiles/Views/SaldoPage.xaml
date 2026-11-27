@@ -1,0 +1,13 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Examenunidad2_3Aplicacionesmobiles.Views.SaldoPage">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Entry Placeholder="Ingreso Mensual" Text="{Binding IngresoMens}" />
+        <Entry Placeholder="Gastos Fijos" Text="{Binding GastosFig}" />
+        <Entry Placeholder="Gastos Variables" Text="{Binding GastosVar}" />
+        <Button Text="Calcular Saldo Disponible" Command="{Binding CalcularCommand}" />
+        <Label Text="{Binding Mensaje}" TextColor="Red" />
+        <Label Text="{Binding Rendimiento}" />
+        <Label Text="{Binding Nivel}" />
+    </VerticalStackLayout>
+</ContentPage>
